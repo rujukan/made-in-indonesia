@@ -279,6 +279,7 @@
 1. (⭐ 1) [PkDx: A PokeDex app](https://github.com/svspicious/pkdx) - `A simple pokedex web app built with react.js, typescript, & love` *by [Wisesa](https://github.com/svspicious)*
 1. (⭐ 1) [Pray Box](https://github.com/amirisback/pray-box) - `Pray Box, Catat Shalat, Muslim Mobile Apps, Aplikasi berbasis android yang di khususkan untuk pencatatan sholat` *by [Faisal Amir](https://github.com/amirisback)*
 1. (⭐ 0) [Pokédex](https://github.com/xerod/pokedex) - `This project use graphql-pokeapi that show Pokemon list and Pokemon details. I'm using window.localStorage Web API to persist data on the browser.` *by [Akramurridjal Rahman](https://github.com/xerod)*
+1. (⭐ 1) [Palembang-CCTV-Streams](https://github.com/akuncadangans1tu-beep/Palembang-CCTV-Streams) - `Playlist CCTV publik Palembang & tol Sumatera dengan update otomatis harian, thumbnail, dan dataset uptime terbuka.` *by [Sakha](https://github.com/akuncadangans1tu-beep)*
 
 <p align="right"><a href="#-made-in-indonesia">Top</a></p>
 
