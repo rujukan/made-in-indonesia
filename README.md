@@ -13,6 +13,7 @@
 ## A 
 1. (⭐ 3,565) [Automa](https://github.com/Kholid060/automa) - `A chrome extension for automating your browser by connecting blocks` *by [Ahmad Kholid](https://github.com/Kholid060)*
 1. (⭐ 121) [AdBlockID](https://github.com/realodix/AdBlockID) - `An effective filter for removing most ads on Indonesian and Malaysian websites. ` *by [ realodix ](https://github.com/realodix)*
+1. (⭐ 4) [adip-tools](https://github.com/adiprmx/adip-tools) - `1,262 free Indonesian-language tools — calculators, converters, generators. PWA, mostly offline.` *by [ADIP RMX](https://github.com/adiprmx)*
 1. (⭐ 1,543) [avatar](https://github.com/laravolt/avatar) - `Plug n play avatar, turn name, email, and any other string into beautiful avatar (or gravatar), effortless.` *by [Laravolt](https://github.com/laravolt)*
 1. (⭐ 391) [Awesome Docker Security](https://github.com/myugan/awesome-docker-security) - `A curated list of awesome Docker security resources` *by [Muhammad Yuga N.](https://github.com/myugan)*
 1. (⭐ 298) [Awesome CI/CD Security](https://github.com/myugan/awesome-cicd-security) - `A curated list of awesome CI CD security resources` *by [Muhammad Yuga N.](https://github.com/myugan)*
