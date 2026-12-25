@@ -296,6 +296,7 @@
 
 ## R
 1. (⭐ 656) [Rakit Validation](https://github.com/rakit/validation) - `PHP Standalone Validation Library` *by [Muhammad Syifa](https://github.com/emsifa)*
+- [9RouterX](https://github.com/yanstd888/9routerx) - Self-hosted LLM gateway & token saver dalam satu binary Go (`127.0.0.1:20128`) untuk Claude Code, Cursor, Cline, dan Codex CLI dengan translasi OpenAI/Anthropic/Gemini, failover otomatis, kompresi konteks, serta 248 model gratis ([9routerx.yanstd.dev](https://9routerx.yanstd.dev)).
 1. (⭐ 364) [React Native Credit Card](https://github.com/sonnylazuardi/react-native-credit-card) - `A better credit card form for React Native` *by [Sonny Lazuardi](https://github.com/sonnylazuardi)*
 1. (⭐ 239) [React Native + Expo Starter Templates](https://github.com/codingki/react-native-expo-template) - `starter templates for building apps with react native and expo` *by [Nur Fikri](https://github.com/codingki)*
 1. (⭐ 232) [RuangAdmin](https://github.com/indrijunanda/RuangAdmin) - `RuangAdmin - Free Admin Control Panel Themes Based on Bootstrap 4` *by [indri junanda](https://github.com/indrijunanda)*
